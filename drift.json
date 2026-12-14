@@ -1,12 +1,12 @@
 {
-    "version": "0.0.15",
+    "version": "0.0.16",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/aymanbagabas/drift/releases/download/v0.0.15/drift_0.0.15_windows_amd64.zip",
+            "url": "https://github.com/aymanbagabas/drift/releases/download/v0.0.16/drift_0.0.16_windows_amd64.zip",
             "bin": [
                 "drift.exe"
             ],
-            "hash": "1e5c8fbdcf346d6f0850d84d6df8cc5767b8d42b04b8d9ae029c14484d3e8398"
+            "hash": "079ab76872877312fd42977541706b2546dcde65ff3462697f2f6d626da0038c"
         }
     },
     "homepage": "https://github.com/aymanbagabas/drift",
