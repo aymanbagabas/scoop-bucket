@@ -1,0 +1,15 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/aymanbagabas/nowplaying/releases/download/v0.1.0/nowplaying_0.1.0_windows_amd64.zip",
+            "bin": [
+                "now.exe"
+            ],
+            "hash": "f5af31e70c121a69a2268af1924d5fd1e4f4e19bc984e5e154ed03f1e470175a"
+        }
+    },
+    "homepage": "https://github.com/aymanbagabas/nowplaying",
+    "license": "MIT",
+    "description": "Read and control the media player that is playing now."
+}
