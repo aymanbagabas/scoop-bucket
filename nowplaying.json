@@ -1,19 +1,19 @@
 {
-    "version": "0.1.1",
+    "version": "0.2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/aymanbagabas/nowplaying/releases/download/v0.1.1/nowplaying_0.1.1_windows_amd64.zip",
+            "url": "https://github.com/aymanbagabas/nowplaying/releases/download/v0.2.0/nowplaying_0.2.0_windows_amd64.zip",
             "bin": [
                 "now.exe"
             ],
-            "hash": "cee19931c238488b51bf801dc63a1987fb687331ee415878b545154e255f848b"
+            "hash": "ee41c2b534b77638cac8f01c96addf9ee7fe8a887aefbfd4764ea163d41fa477"
         },
         "arm64": {
-            "url": "https://github.com/aymanbagabas/nowplaying/releases/download/v0.1.1/nowplaying_0.1.1_windows_arm64.zip",
+            "url": "https://github.com/aymanbagabas/nowplaying/releases/download/v0.2.0/nowplaying_0.2.0_windows_arm64.zip",
             "bin": [
                 "now.exe"
             ],
-            "hash": "df479839f316aa751faabc7087298a173ee16bea8cfd1fdcb30249b736b1993c"
+            "hash": "1a4d860c5d1c68a46d1284fcfa1dbcf88d6ff303eb63d8b92417f2f0195c21f6"
         }
     },
     "homepage": "https://github.com/aymanbagabas/nowplaying",
